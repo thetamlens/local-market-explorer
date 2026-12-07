@@ -1,0 +1,30 @@
+{
+  "name": "local-market-explorer",
+  "version": "1.0.0",
+  "description": "Free local-market snapshot for the trades: Census demographics for any US city plus BLS employment, establishment counts, and wages for your trade. No API keys, no dependencies.",
+  "license": "MIT",
+  "author": "TamLens (https://tamlens.com)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thetamlens/local-market-explorer.git"
+  },
+  "type": "module",
+  "bin": {
+    "local-market-explorer": "./index.js"
+  },
+  "main": "./index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "census",
+    "acs",
+    "bls",
+    "qcew",
+    "local-market",
+    "market-research",
+    "demographics",
+    "trades",
+    "small-business"
+  ]
+}
